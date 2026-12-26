@@ -1,4 +1,4 @@
-# Student Study Habits EDA
+# Student Study Habits EDA (solution for chatoor challenge)
 
 Exploratory data analysis on study time with absences and final grades.
 
